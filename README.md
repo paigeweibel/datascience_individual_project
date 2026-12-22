@@ -9,7 +9,7 @@ Files
 
 datascience_project.ipynb – Jupyter Notebook containing the complete analysis, code, figures and results.
 
-avonet.csv – Original dataset used in the analysis.
+avonet.csv – Original dataset used in the analysis - obtained from: https://opentraits.org/datasets/avonet.html 
 
 Dataset
 
